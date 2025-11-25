@@ -1,0 +1,112 @@
+ body {
+            background-color: rgba(31, 50, 112, 0.03);
+            background-image: url(./paw-solid-full.svg);
+            background-size: 50px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+      
+main {
+    background-color:rgba(255, 255, 255, 0.95);
+    width: 1024px;
+    padding: 10px;
+    margin: auto;
+}
+      
+nav ul {
+    height: 38px;
+    list-style: none;
+    padding: 0;
+    border: 2px solid rgba(31, 50, 112, 0.3);
+    background-color: #fff;
+    margin: 0;
+    display: inline;
+}   
+nav ul li {
+    float: left;
+    border-left: 1px solid rgba(31, 50, 112, 0.3);
+    border-right: 1px solid rgba(31, 50, 112, 0.3);
+}
+nav ul li a {
+    color: darkblue;
+    text-decoration: none;
+    font-size: 1.2em;
+    padding: 8px 56px;
+    line-height: 2em;
+    text-align: center;
+}
+aside {
+    
+    float: right;
+    background-color: #fff;
+    padding: 15px;
+    color: darkblue;
+    border: 1px solid rgba(31, 50, 112, 0.3);
+    border-radius: 5% 20%;
+}
+aside img {
+    width: 32px;
+    padding: 3px;
+}
+aside a:hover {
+    
+    background-color: rgba(31, 50, 112, 0.3);
+    
+}
+aside a {
+    text-decoration: none;
+}
+h1, h2{
+    color: darkblue;
+    background-color:rgb(230, 230, 230);
+}
+
+h5 {
+    color: #666;
+    text-align: center;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+}
+ 
+h6{
+    color: #666;
+
+}
+footer{
+    text-align: center;
+}
+
+/* Container para as três caixas */
+article {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Estilo geral das caixas */
+.quadros {
+    flex: 1;
+    min-width: 250px;
+    border: 2px solid rgba(31, 50, 112, 0.8);
+    padding: 15px;
+    background-color: #fff;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Destaque para Visão */
+#visao {
+    background-color: rgba(31, 50, 112, 0.3);
+}
+
+.container_quadros {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+            
+        
+        
